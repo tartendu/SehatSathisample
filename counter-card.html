@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Counter card — website &amp; QR code</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    @page { size: A5 portrait; margin: 0; }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh; display: grid; place-items: center; gap: 20px; padding: 24px;
+      background: #ecf3ee; color: #132a1e;
+      font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", "Nirmala UI", system-ui, sans-serif;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .card {
+      width: 148mm; min-height: 210mm; padding: 14mm 12mm; border-radius: 6mm;
+      background: #ffffff; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6mm;
+      box-shadow: 0 30px 60px -24px rgba(19, 42, 30, .35);
+    }
+    .mark { width: 16mm; height: 16mm; border-radius: 50%; background: linear-gradient(145deg, #3d7f61, #1f4a36); display: grid; place-items: center; }
+    .mark svg { width: 9mm; height: 9mm; stroke: #ffffff; stroke-width: 3; stroke-linecap: round; fill: none; }
+    h1 { font-size: 8.6mm; font-weight: 800; line-height: 1.15; letter-spacing: -.03em; }
+    .hi { font-family: "Noto Sans Devanagari", "Nirmala UI", sans-serif; }
+    .name-hi { font-size: 6mm; font-weight: 700; color: #2d6a4f; margin-top: 1.5mm; }
+    .scan { font-size: 4.6mm; font-weight: 700; line-height: 1.45; }
+    .scan .hi { display: block; font-weight: 500; color: #2b443c; }
+    .qr { width: 78mm; padding: 4mm; border: 1mm solid #132a1e; border-radius: 6mm; background: #fff; }
+    .qr svg { display: block; width: 100%; height: auto; }
+    .url { font-family: ui-monospace, Consolas, monospace; font-size: 5mm; font-weight: 700; padding: 2.5mm 5mm; border-radius: 99mm; background: #d8f3dc; word-break: break-all; }
+    .meta { margin-top: auto; width: 100%; padding-top: 5mm; border-top: .3mm solid rgba(13, 38, 32, .2); display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; text-align: left; font-size: 3.3mm; }
+    .meta small { display: block; text-transform: uppercase; letter-spacing: .06em; font-size: 2.5mm; font-weight: 700; color: #5d6e66; }
+    .meta strong { font-family: ui-monospace, Consolas, monospace; font-size: 3.4mm; }
+    .meta .plain { font-family: inherit; }
+    .actions { display: flex; gap: 10px; }
+    button, .back { font: inherit; font-weight: 700; padding: 12px 22px; border-radius: 99px; border: 0; cursor: pointer; background: linear-gradient(90deg, #45a57a, #2d6a4f); color: #fff; text-decoration: none; }
+    .back { background: #fff; color: #132a1e; border: 1px solid rgba(19, 42, 30, .18); }
+    @media print {
+      body { background: #fff; padding: 0; display: block; }
+      .card { box-shadow: none; border-radius: 0; width: 148mm; height: 210mm; }
+      .actions { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="mark"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></div>
+    <div>
+      <h1 id="name"></h1>
+      <p class="name-hi hi" id="nameHi"></p>
+    </div>
+    <p class="scan">
+      Scan to see our drug licence, pharmacist and medicine stock
+      <span class="hi">हमारा ड्रग लाइसेंस, फार्मासिस्ट और दवा स्टॉक देखने के लिए स्कैन करें</span>
+    </p>
+    <div class="qr" id="qr"></div>
+    <p class="url" id="url"></p>
+    <div class="meta">
+      <div><small>Drug licence No. · ड्रग लाइसेंस नं.</small><strong id="lic"></strong></div>
+      <div><small>Pharmacist · फार्मासिस्ट</small><strong class="plain" id="pharm"></strong></div>
+    </div>
+  </main>
+
+  <div class="actions">
+    <a class="back" href="index.html">← Website</a>
+    <button type="button" onclick="window.print()">Print this card</button>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/vendor/qrcode.js"></script>
+  <script>
+    (function () {
+      var P = window.PHARMACY;
+      var set = function (id, text) { document.getElementById(id).textContent = text; };
+      set("name", P.name.en);
+      set("nameHi", P.name.hi);
+      set("url", String(P.website).replace(/^https?:\/\//, "").replace(/\/$/, ""));
+      set("lic", P.licence.form20 + " · " + P.licence.form21);
+      set("pharm", P.pharmacist.name.en + " (" + P.pharmacist.regNo + ")");
+      document.title = P.name.en + " — counter card";
+
+      var qr = qrcode(0, "M");
+      qr.addData(String(P.website));
+      qr.make();
+      var n = qr.getModuleCount(), m = 2, size = n + m * 2, d = "";
+      for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (qr.isDark(r, c)) d += "M" + (c + m) + " " + (r + m) + "h1v1h-1z";
+      document.getElementById("qr").innerHTML =
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + size + " " + size + '" shape-rendering="crispEdges">' +
+        '<rect width="' + size + '" height="' + size + '" fill="#fff"/><path d="' + d + '" fill="#0d2620"/></svg>';
+    })();
+  </script>
+</body>
+</html>
