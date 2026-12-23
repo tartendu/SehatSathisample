@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sehat Sathi Medical Store — Licence, pharmacist &amp; medicine stock</title>
+  <meta name="description" content="Drug licence details, registered pharmacist and weekly medicine stock of our retail pharmacy.">
+  <meta name="theme-color" content="#f4f8f5">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <script>
+    // Set theme and language before first paint to avoid a flash.
+    (function () {
+      var d = document.documentElement, theme = null, lang = null;
+      try { theme = localStorage.getItem("theme"); lang = localStorage.getItem("lang"); } catch (e) {}
+      // A link can force either one: index.html?lang=hi or ?theme=dark
+      try {
+        var q = new URLSearchParams(location.search);
+        if (q.get("lang")) lang = q.get("lang");
+        if (q.get("theme")) theme = q.get("theme");
+      } catch (e) {}
+      d.dataset.theme = theme === "dark" ? "dark" : "light";
+      d.lang = lang === "hi" ? "hi" : "en";
+      d.classList.add("js");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.7A8.4 8.4 0 1 1 21 11.5z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M4 9v11h16V9M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M9 20v-6h6v6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><path d="M10.5 20.5a5 5 0 0 1-7-7l9-9a5 5 0 0 1 7 7zM8.5 8.5l7 7"/></symbol>
+  </defs>
+</svg>
+
+<div class="progress" aria-hidden="true"></div>
+
+<p class="sample-bar" id="sampleBar" hidden data-i18n="sample.bar"></p>
+
+<header class="nav-wrap" id="top">
+  <div class="nav" id="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg class="icon"><use href="#i-plus"/></svg></span>
+      <span class="brand-name" data-bind="shortName"></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Sections">
+      <a href="#details" data-i18n="nav.details"></a>
+      <a href="#pharmacist" data-i18n="nav.pharmacist"></a>
+      <a href="#stock" data-i18n="nav.stock"></a>
+      <a href="#faq" data-i18n="nav.faq"></a>
+      <a href="#visit" data-i18n="nav.visit"></a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" type="button" data-i18n-aria="a.lang">
+        <span data-lang="en">EN</span><span data-lang="hi">हिं</span>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" data-i18n-aria="a.theme">
+        <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm nav-call" data-link="tel">
+        <svg class="icon"><use href="#i-phone"/></svg><span data-i18n="nav.call"></span>
+      </a>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="a.menu">
+        <svg class="icon icon-menu"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================ HERO ============================ -->
+  <section class="hero" id="hero">
+    <div class="hero-stage">
+      <!-- Soft green halo behind the headline -->
+      <div class="aura" aria-hidden="true">
+        <i class="aura-glow"></i>
+        <i class="aura-band" style="--s:.93;--bw:14px;--bc:rgba(216,243,220,.35);--bl:12px"></i>
+        <i class="aura-band" style="--s:.85;--bw:16px;--bc:rgba(183,228,199,.38);--bl:12px"></i>
+        <i class="aura-band" style="--s:.76;--bw:18px;--bc:rgba(149,213,178,.42);--bl:14px"></i>
+        <i class="aura-band" style="--s:.67;--bw:18px;--bc:rgba(149,213,178,.44);--bl:14px"></i>
+        <i class="aura-band" style="--s:.58;--bw:16px;--bc:rgba(116,198,157,.34);--bl:12px"></i>
+        <i class="aura-band" style="--s:.49;--bw:14px;--bc:rgba(183,228,199,.38);--bl:12px"></i>
+        <i class="aura-band" style="--s:.41;--bw:12px;--bc:rgba(216,243,220,.48);--bl:10px"></i>
+        <i class="aura-swirl"></i>
+        <i class="aura-line" style="--s:.97"></i>
+        <i class="aura-line" style="--s:.72"></i>
+        <i class="aura-line" style="--s:.45"></i>
+        <i class="aura-core"></i>
+        <i class="aura-orbit"><b style="--x:-.30;--y:-.33;--d:9px"></b><b style="--x:-.20;--y:-.40;--d:6px"></b><b style="--x:-.38;--y:-.20;--d:5px"></b><b style="--x:.34;--y:.28;--d:6px"></b></i>
+      </div>
+
+      <!-- Floating tiles and pills -->
+      <span class="tile tile-l" aria-hidden="true" style="--depth:22"><span class="tile-in"><svg class="icon"><use href="#i-shield"/></svg></span><i class="tile-badge"><svg class="icon"><use href="#i-check"/></svg></i></span>
+      <span class="tile tile-r" aria-hidden="true" style="--depth:-18"><span class="tile-in"><svg class="icon"><use href="#i-clock"/></svg></span><i class="tile-ping"></i></span>
+      <span class="capsule cap-1" aria-hidden="true" style="--depth:30"></span>
+      <span class="capsule cap-2" aria-hidden="true" style="--depth:-26"></span>
+      <span class="tablet tab-1" aria-hidden="true" style="--depth:16"></span>
+
+      <div class="container hero-inner">
+        <p class="pill-tag hero-eyebrow">
+          <span class="status-dot" data-status-dot></span>
+          <span data-i18n="hero.eyebrow"></span>
+          <span class="sep">·</span>
+          <span data-status-label></span>
+        </p>
+
+        <h1 class="hero-title">
+          <span class="line"><span data-i18n="hero.t1"></span></span>
+          <span class="line"><span class="serif" data-i18n="hero.t2"></span></span>
+        </h1>
+
+        <p class="hero-lead" data-i18n="hero.lead"></p>
+
+        <div class="hero-cta">
+          <a class="cta-capsule" href="#stock">
+            <span class="cta-main" data-i18n="hero.cta1"></span>
+            <span class="cta-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="text-link" data-link="whatsapp" target="_blank" rel="noopener">
+            <span data-i18n="hero.cta2"></span><svg class="icon"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Four facts a customer or inspector looks for first -->
+    <div class="container">
+      <div class="trust">
+        <article class="tcard tilt" style="--n:0">
+          <span class="t-icon t-status"><span class="status-dot" data-status-dot></span></span>
+          <div>
+            <small data-i18n="card.today"></small>
+            <strong data-status-label></strong>
+            <span class="t-sub" data-status-sub></span>
+          </div>
+        </article>
+
+        <article class="tcard tilt" style="--n:1">
+          <span class="t-icon"><svg class="icon"><use href="#i-shield"/></svg></span>
+          <div>
+            <small data-i18n="card.licence"></small>
+            <strong class="mono" data-bind="licence.form20"></strong>
+            <span class="tag tag-ok" data-licence-state></span>
+          </div>
+        </article>
+
+        <article class="tcard tilt" style="--n:2">
+          <img class="avatar" data-photo alt="">
+          <div>
+            <small data-i18n="card.pharmacist"></small>
+            <strong data-bind="pharmacist.name"></strong>
+            <span class="t-sub mono" data-bind="pharmacist.regNo"></span>
+          </div>
+        </article>
+
+        <article class="tcard tcard-stock tilt" style="--n:3">
+          <div class="t-row">
+            <span class="t-icon"><svg class="icon"><use href="#i-calendar"/></svg></span>
+            <div>
+              <small data-i18n="card.stock"></small>
+              <strong data-stock-date="short"></strong>
+            </div>
+          </div>
+          <div class="mini-bar" data-mini-bar aria-hidden="true"><i class="mb-in"></i><i class="mb-low"></i><i class="mb-out"></i></div>
+          <div class="mini-legend" data-mini-legend></div>
+        </article>
+      </div>
+    </div>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+  </section>
+
+  <!-- ============================ LICENCE ============================ -->
+  <section class="section" id="details">
+    <div class="container">
+      <header class="section-head center" data-reveal>
+        <p class="pill-tag"><i class="dot"></i><span data-i18n="det.eyebrow"></span></p>
+        <h2><span data-i18n="det.t1"></span> <span class="serif" data-i18n="det.t2"></span></h2>
+        <p class="lead" data-i18n="det.lead"></p>
+      </header>
+
+      <div class="bento">
+        <article class="card card-licence tilt" data-reveal>
+          <div class="card-top">
+            <h3 data-i18n="det.licNo"></h3>
+            <span class="tag tag-ok" data-licence-state></span>
+          </div>
+
+          <div class="lic-row">
+            <div>
+              <p class="label" data-i18n="det.form20"></p>
+              <p class="lic-num mono" data-bind="licence.form20"></p>
+            </div>
+            <button class="copy-btn" type="button" data-copy="licence.form20">
+              <svg class="icon ic-copy"><use href="#i-copy"/></svg><svg class="icon ic-done"><use href="#i-check"/></svg>
+              <span data-copy-label></span>
+            </button>
+          </div>
+
+          <div class="lic-row">
+            <div>
+              <p class="label" data-i18n="det.form21"></p>
+              <p class="lic-num mono" data-bind="licence.form21"></p>
+            </div>
+            <button class="copy-btn" type="button" data-copy="licence.form21">
+              <svg class="icon ic-copy"><use href="#i-copy"/></svg><svg class="icon ic-done"><use href="#i-check"/></svg>
+              <span data-copy-label></span>
+            </button>
+          </div>
+
+          <dl class="kv">
+            <div><dt data-i18n="det.authority"></dt><dd data-bind="licence.authority"></dd></div>
+            <div><dt data-i18n="det.valid"></dt><dd data-licence-valid></dd></div>
+          </dl>
+
+          <p class="note"><svg class="icon"><use href="#i-file"/></svg><span data-i18n="det.note"></span></p>
+        </article>
+
+        <article class="card card-metric tilt" data-reveal style="--d:80ms">
+          <span class="check-badge"><i><svg class="icon"><use href="#i-check"/></svg></i></span>
+          <div>
+            <p class="metric"><span data-count="years">0</span><span class="plus">+</span></p>
+            <p class="metric-label" data-i18n="stat.years"></p>
+          </div>
+        </article>
+
+        <article class="card card-holder tilt" data-reveal style="--d:160ms">
+          <span class="card-icon"><svg class="icon"><use href="#i-user"/></svg></span>
+          <div>
+            <p class="label" data-i18n="det.holder"></p>
+            <p class="big" data-bind="licence.holderName"></p>
+            <p class="label mt" data-i18n="det.holderAddr"></p>
+            <p class="body" data-bind="licence.holderAddress"></p>
+          </div>
+        </article>
+
+        <article class="card card-shop tilt" data-reveal style="--d:240ms">
+          <div class="shop-copy">
+            <p class="label" data-i18n="det.shop"></p>
+            <p class="big" data-bind="name"></p>
+            <p class="label mt" data-i18n="det.shopAddr"></p>
+            <p class="body" data-bind="address"></p>
+            <p class="since" data-since></p>
+          </div>
+          <div class="arcs" aria-hidden="true">
+            <i class="arc a1"></i><i class="arc a2"></i><i class="arc a3"></i>
+            <span class="arc-dot d1"><svg class="icon"><use href="#i-pin"/></svg></span>
+            <span class="arc-dot d2"><svg class="icon"><use href="#i-store"/></svg></span>
+            <span class="arc-dot d3"><svg class="icon"><use href="#i-pill"/></svg></span>
+            <span class="arc-dot d4"><svg class="icon"><use href="#i-clock"/></svg></span>
+            <span class="arc-dot d5"><svg class="icon"><use href="#i-phone"/></svg></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ PHARMACIST ============================ -->
+  <section class="section section-alt" id="pharmacist">
+    <div class="container pharm">
+      <div class="pharm-photo" data-reveal>
+        <div class="photo-frame">
+          <img data-photo alt="" width="400" height="400">
+          <span class="photo-tag" data-sample-only data-i18n="ph.samplePhoto"></span>
+        </div>
+        <div class="photo-badge">
+          <span class="check-badge sm"><i><svg class="icon"><use href="#i-check"/></svg></i></span>
+          <div><small data-i18n="ph.eyebrow"></small><strong class="mono" data-bind="pharmacist.regNo"></strong></div>
+        </div>
+      </div>
+
+      <div class="pharm-info">
+        <header class="section-head left" data-reveal>
+          <p class="pill-tag"><i class="dot"></i><span data-i18n="ph.eyebrow"></span></p>
+          <h2><span data-i18n="ph.t1"></span> <span class="serif" data-i18n="ph.t2"></span></h2>
+          <p class="lead" data-i18n="ph.lead"></p>
+        </header>
+
+        <div class="pharm-card card tilt" data-reveal style="--d:100ms">
+          <p class="pharm-name" data-bind="pharmacist.name"></p>
+          <dl class="kv kv-2">
+            <div><dt data-i18n="ph.reg"></dt><dd class="mono" data-bind="pharmacist.regNo"></dd></div>
+            <div><dt data-i18n="ph.qual"></dt><dd data-bind="pharmacist.qualification"></dd></div>
+            <div><dt data-i18n="ph.council"></dt><dd data-bind="pharmacist.council"></dd></div>
+            <div><dt data-i18n="ph.duty"></dt><dd data-i18n="ph.dutyVal"></dd></div>
+          </dl>
+          <a class="btn btn-primary" data-link="whatsapp" target="_blank" rel="noopener">
+            <svg class="icon"><use href="#i-chat"/></svg><span data-i18n="ph.ask"></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ STOCK ============================ -->
+  <section class="section" id="stock">
+    <div class="container">
+      <header class="section-head split" data-reveal>
+        <div>
+          <p class="pill-tag"><i class="dot"></i><span data-i18n="st.eyebrow"></span></p>
+          <h2><span data-i18n="st.t1"></span> <span class="serif" data-i18n="st.t2"></span></h2>
+        </div>
+        <div class="updated">
+          <span class="updated-icon"><svg class="icon"><use href="#i-calendar"/></svg></span>
+          <div>
+            <small data-i18n="st.updated"></small>
+            <strong data-stock-date="long"></strong>
+            <span class="weekly"><i></i><span data-i18n="st.weekly"></span></span>
+          </div>
+        </div>
+      </header>
+
+      <div class="stock-panel card" data-reveal>
+        <div class="toolbar">
+          <label class="search">
+            <svg class="icon"><use href="#i-search"/></svg>
+            <input type="search" id="stockSearch" autocomplete="off" data-i18n-ph="st.search" data-i18n-aria="st.search">
+          </label>
+          <div class="segmented" id="statusFilter" role="group"></div>
+        </div>
+
+        <div class="chips" id="catChips" role="group"></div>
+
+        <div class="table-wrap">
+          <table class="stock-table" id="stockTable">
+            <thead>
+              <tr>
+                <th data-i18n="st.colMed"></th>
+                <th data-i18n="st.colMaker"></th>
+                <th data-i18n="st.colPack"></th>
+                <th class="th-qty" data-i18n="st.colQty"></th>
+                <th data-i18n="st.colStatus"></th>
+              </tr>
+            </thead>
+            <tbody id="stockBody"></tbody>
+          </table>
+
+          <div class="empty" id="stockEmpty" hidden>
+            <span class="empty-icon"><svg class="icon"><use href="#i-search"/></svg></span>
+            <p class="big" data-i18n="st.empty"></p>
+            <p data-i18n="st.emptyHint"></p>
+            <button class="btn btn-ghost btn-sm" type="button" id="clearFilters" data-i18n="st.clear"></button>
+          </div>
+        </div>
+
+        <div class="stock-foot">
+          <p id="stockCount" aria-live="polite"></p>
+          <button class="btn btn-ghost btn-sm" type="button" id="stockMore" hidden></button>
+        </div>
+      </div>
+
+      <p class="note" data-reveal><svg class="icon"><use href="#i-file"/></svg><span data-i18n="st.disclaimer"></span></p>
+    </div>
+  </section>
+
+  <!-- ============================ SERVICES ============================ -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <header class="section-head split" data-reveal>
+        <div>
+          <p class="pill-tag"><i class="dot"></i><span data-i18n="sv.eyebrow"></span></p>
+          <h2><span data-i18n="sv.t1"></span> <span class="serif" data-i18n="sv.t2"></span></h2>
+        </div>
+        <p class="lead" data-i18n="sv.lead"></p>
+      </header>
+
+      <div class="services">
+        <article class="service" data-reveal>
+          <span class="service-icon"><svg class="icon"><use href="#i-file"/></svg></span>
+          <h3 data-i18n="sv1.t"></h3><p data-i18n="sv1.d"></p>
+        </article>
+        <article class="service featured" data-reveal style="--d:90ms">
+          <span class="service-icon"><svg class="icon"><use href="#i-snow"/></svg></span>
+          <h3 data-i18n="sv2.t"></h3><p data-i18n="sv2.d"></p>
+        </article>
+        <article class="service soft" data-reveal style="--d:180ms">
+          <span class="service-icon"><svg class="icon"><use href="#i-truck"/></svg></span>
+          <h3 data-i18n="sv3.t"></h3><p data-i18n="sv3.d"></p>
+        </article>
+        <article class="service" data-reveal style="--d:270ms">
+          <span class="service-icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+          <h3 data-i18n="sv4.t"></h3><p data-i18n="sv4.d"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FAQ ============================ -->
+  <section class="section" id="faq">
+    <div class="container faq">
+      <header class="section-head left faq-head" data-reveal>
+        <p class="pill-tag"><svg class="icon"><use href="#i-help"/></svg><span data-i18n="faq.eyebrow"></span></p>
+        <h2><span data-i18n="faq.t1"></span> <span class="accent" data-i18n="faq.t2"></span></h2>
+        <p class="lead" data-i18n="faq.lead"></p>
+        <a class="text-link" data-link="tel"><span data-i18n="faq.call"></span><svg class="icon"><use href="#i-arrow"/></svg></a>
+      </header>
+
+      <div class="accordion" id="accordion">
+        <div class="acc-item open" data-reveal>
+          <button class="acc-head" type="button" aria-expanded="true"><span data-i18n="faq.q1"></span><i class="acc-btn"><svg class="icon"><use href="#i-chevron"/></svg></i></button>
+          <div class="acc-body"><div><p data-i18n="faq.a1"></p></div></div>
+        </div>
+        <div class="acc-item" data-reveal style="--d:60ms">
+          <button class="acc-head" type="button" aria-expanded="false"><span data-i18n="faq.q2"></span><i class="acc-btn"><svg class="icon"><use href="#i-chevron"/></svg></i></button>
+          <div class="acc-body"><div><p data-i18n="faq.a2"></p></div></div>
+        </div>
+        <div class="acc-item" data-reveal style="--d:120ms">
+          <button class="acc-head" type="button" aria-expanded="false"><span data-i18n="faq.q3"></span><i class="acc-btn"><svg class="icon"><use href="#i-chevron"/></svg></i></button>
+          <div class="acc-body"><div><p data-i18n="faq.a3"></p></div></div>
+        </div>
+        <div class="acc-item" data-reveal style="--d:180ms">
+          <button class="acc-head" type="button" aria-expanded="false"><span data-i18n="faq.q4"></span><i class="acc-btn"><svg class="icon"><use href="#i-chevron"/></svg></i></button>
+          <div class="acc-body"><div><p data-i18n="faq.a4"></p></div></div>
+        </div>
+        <div class="acc-item" data-reveal style="--d:240ms">
+          <button class="acc-head" type="button" aria-expanded="false"><span data-i18n="faq.q5"></span><i class="acc-btn"><svg class="icon"><use href="#i-chevron"/></svg></i></button>
+          <div class="acc-body"><div><p data-i18n="faq.a5"></p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ VISIT ============================ -->
+  <section class="section section-alt" id="visit">
+    <div class="container">
+      <header class="section-head center" data-reveal>
+        <p class="pill-tag"><i class="dot"></i><span data-i18n="vs.eyebrow"></span></p>
+        <h2><span data-i18n="vs.t1"></span> <span class="serif" data-i18n="vs.t2"></span></h2>
+      </header>
+
+      <div class="visit">
+        <article class="card visit-card tilt" data-reveal>
+          <p class="label" data-i18n="vs.address"></p>
+          <p class="big" data-bind="address"></p>
+          <a class="text-link" data-link="maps" target="_blank" rel="noopener">
+            <span data-i18n="vs.directions"></span><svg class="icon"><use href="#i-arrow-ur"/></svg>
+          </a>
+
+          <div class="contact-list">
+            <a class="contact" data-link="tel">
+              <span class="card-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+              <div><small data-i18n="vs.call"></small><strong data-bind="phone"></strong></div>
+            </a>
+            <a class="contact" data-link="whatsapp" target="_blank" rel="noopener">
+              <span class="card-icon"><svg class="icon"><use href="#i-chat"/></svg></span>
+              <div><small data-i18n="vs.whatsapp"></small><strong data-bind="phone"></strong></div>
+            </a>
+            <a class="contact" data-link="mail">
+              <span class="card-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+              <div><small data-i18n="vs.email"></small><strong data-bind="email"></strong></div>
+            </a>
+          </div>
+        </article>
+
+        <article class="card hours-card tilt" data-reveal style="--d:90ms">
+          <div class="card-top">
+            <p class="label" data-i18n="vs.hours"></p>
+            <span class="tag" data-status-tag></span>
+          </div>
+          <ul class="hours" id="hoursList"></ul>
+        </article>
+
+        <article class="card qr-card" data-reveal style="--d:180ms">
+          <div class="qr-box"><div id="qr"></div><span class="scan-line" aria-hidden="true"></span></div>
+          <h3 data-i18n="qr.title"></h3>
+          <p data-i18n="qr.lead"></p>
+          <p class="qr-url mono" data-site-url></p>
+          <a class="btn btn-white btn-sm" href="counter-card.html" target="_blank" rel="noopener">
+            <svg class="icon"><use href="#i-print"/></svg><span data-i18n="qr.print"></span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name" data-bind="name"></p>
+        <p data-bind="address"></p>
+      </div>
+      <div>
+        <p class="label" data-i18n="ft.licence"></p>
+        <p class="mono"><span data-bind="licence.form20"></span> · <span data-bind="licence.form21"></span></p>
+      </div>
+      <div>
+        <p class="label" data-i18n="ft.pharmacist"></p>
+        <p><span data-bind="pharmacist.name"></span> · <span class="mono" data-bind="pharmacist.regNo"></span></p>
+      </div>
+    </div>
+
+    <p class="footer-disclaimer" data-i18n="ft.disclaimer"></p>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> <span data-bind="name"></span>. <span data-i18n="ft.rights"></span></p>
+      <a class="text-link" href="#top"><span data-i18n="ft.top"></span><svg class="icon"><use href="#i-arrow-up"/></svg></a>
+    </div>
+
+    <p class="wordmark" data-bind="shortName" aria-hidden="true"></p>
+  </div>
+</footer>
+
+<noscript><p style="padding:24px;text-align:center">Please enable JavaScript to view the pharmacy details and medicine stock.</p></noscript>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/vendor/qrcode.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -5,6 +5,8 @@
    2. Set `sample: false` to remove the "sample website" strip.
    3. Every week: update the `qty` numbers in STOCK and change
       `stockUpdatedOn` to that day's date (YYYY-MM-DD).
+   4. After any change, run `node build-single.mjs` in the project folder.
+      It rebuilds the published index.html in the folder above src/.
 
    Text that appears in both languages is written as { en: "...", hi: "..." }.
    ========================================================================== */
